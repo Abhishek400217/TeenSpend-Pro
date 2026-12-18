@@ -12,7 +12,7 @@ Take full control of your finances with a modern, secure and intelligent expense
    
 
 <p align="center">
-
+ 
 <a href="https://teenspend-pro.vercel.app">
 <img src="https://img.shields.io/badge/🚀%20Live%20Demo-Visit%20Now-6C63FF?style=for-the-badge">
 </a>
